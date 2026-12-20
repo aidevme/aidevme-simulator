@@ -61,5 +61,6 @@ crashlytics-build.properties
 Thumbs.db
 desktop.ini
 
-# Claude Code local settings
-.claude/
+# Claude Code: local settings stay out, the agents of the project are shared
+.claude/*
+!.claude/agents/

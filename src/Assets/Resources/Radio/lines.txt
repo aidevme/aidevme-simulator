@@ -1,0 +1,12 @@
+hello	Sas egy, itt Villám! Látlak, jobbról csatlakozom hozzád. Vétel!
+bye	Sas egy, most mennem kell. Jó repülést neked! Villám, vége.
+slow	Vigyázz, túl lassú vagy! Orrot le, és adj gázt!
+low	Túl gyorsan süllyedsz! Húzd fel a gépet!
+tower	Ott van a János-hegyi kilátó! Onnan az egész várost látni.
+evi	Nézd csak, ott van Évi háza! Integessünk neki!
+alps	Micsoda hegyek! Tarts elég magasságot a csúcsok között.
+chat1	Gyönyörű időnk van ma a repüléshez, ugye?
+chat2	Szépen vezeted a gépet. Csak így tovább!
+chat3	Itt Villám. Minden rendben, itt repülök melletted.
+chat4	Figyelj csak, mindjárt pördülök egyet!
+chat5	Innen fentről minden olyan kicsinek látszik.

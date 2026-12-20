@@ -1,0 +1,1136 @@
+{
+ "code": "HUN",
+ "name": "Hungary",
+ "zoom": 10,
+ "tileX": 556,
+ "tileY": 352,
+ "tilesX": 22,
+ "tilesY": 15,
+ "west": 16.094035,
+ "south": 45.741343,
+ "east": 22.877601,
+ "north": 48.569233,
+ "towns": [
+  {
+   "name": "Budapest",
+   "latitude": 47.501952,
+   "longitude": 19.081375,
+   "population": 1679000
+  },
+  {
+   "name": "Miskolc",
+   "latitude": 48.100409,
+   "longitude": 20.780013,
+   "population": 247757
+  },
+  {
+   "name": "Debrecen",
+   "latitude": 47.53047,
+   "longitude": 21.630039,
+   "population": 231286
+  },
+  {
+   "name": "Szeged",
+   "latitude": 46.250393,
+   "longitude": 20.150026,
+   "population": 187765
+  },
+  {
+   "name": "Pécs",
+   "latitude": 46.080429,
+   "longitude": 18.220014,
+   "population": 186262
+  },
+  {
+   "name": "Nyíregyháza",
+   "latitude": 47.965327,
+   "longitude": 21.718715,
+   "population": 176880
+  },
+  {
+   "name": "Székesfehérvár",
+   "latitude": 47.194676,
+   "longitude": 18.408065,
+   "population": 144319
+  },
+  {
+   "name": "Győr",
+   "latitude": 47.700356,
+   "longitude": 17.630024,
+   "population": 136081
+  },
+  {
+   "name": "Kecskemét",
+   "latitude": 46.900043,
+   "longitude": 19.700027,
+   "population": 113895
+  },
+  {
+   "name": "Szombathely",
+   "latitude": 47.225346,
+   "longitude": 16.628742,
+   "population": 109518
+  },
+  {
+   "name": "Szolnok",
+   "latitude": 47.186356,
+   "longitude": 20.179378,
+   "population": 109261
+  },
+  {
+   "name": "Kaposvár",
+   "latitude": 46.367026,
+   "longitude": 17.799988,
+   "population": 108528
+  },
+  {
+   "name": "Tatabánya",
+   "latitude": 47.549997,
+   "longitude": 18.433,
+   "population": 70541
+  },
+  {
+   "name": "Békéscsaba",
+   "latitude": 46.672002,
+   "longitude": 21.101005,
+   "population": 65206
+  },
+  {
+   "name": "Veszprém",
+   "latitude": 47.090997,
+   "longitude": 17.911,
+   "population": 62023
+  },
+  {
+   "name": "Zalaegerszeg",
+   "latitude": 46.844001,
+   "longitude": 16.84,
+   "population": 61898
+  },
+  {
+   "name": "Eger",
+   "latitude": 47.895003,
+   "longitude": 20.383003,
+   "population": 56647
+  },
+  {
+   "name": "Salgótarján",
+   "latitude": 48.105,
+   "longitude": 19.826002,
+   "population": 39640
+  },
+  {
+   "name": "Vác",
+   "latitude": 47.783658,
+   "longitude": 19.13324,
+   "population": 35293
+  },
+  {
+   "name": "Szekszárd",
+   "latitude": 46.343997,
+   "longitude": 18.712999,
+   "population": 34174
+  }
+ ],
+ "airports": [
+  {
+   "code": "LHBP",
+   "name": "Budapest Liszt Ferenc International Airport",
+   "town": "Budapest",
+   "kind": 2,
+   "latitude": 47.43018,
+   "longitude": 19.262393,
+   "elevation": 151
+  },
+  {
+   "code": "LHDC",
+   "name": "Debrecen International Airport",
+   "town": "Debrecen",
+   "kind": 2,
+   "latitude": 47.489469,
+   "longitude": 21.616278,
+   "elevation": 109
+  },
+  {
+   "code": "LHPP",
+   "name": "Pécs-Pogány International Airport",
+   "town": "Pécs",
+   "kind": 2,
+   "latitude": 45.988891,
+   "longitude": 18.242044,
+   "elevation": 198
+  },
+  {
+   "code": "LHPR",
+   "name": "Győr-Pér Airport",
+   "town": "Győr",
+   "kind": 1,
+   "latitude": 47.628436,
+   "longitude": 17.804718,
+   "elevation": 129
+  },
+  {
+   "code": "LHSM",
+   "name": "Hévíz–Balaton Airport",
+   "town": "Sármellék",
+   "kind": 1,
+   "latitude": 46.686391,
+   "longitude": 17.159084,
+   "elevation": 124
+  },
+  {
+   "code": "LHKA",
+   "name": "Kalocsa-Foktő Airfield",
+   "town": "Kalocsa",
+   "kind": 1,
+   "latitude": 46.55149,
+   "longitude": 18.942299,
+   "elevation": 91
+  },
+  {
+   "code": "LHKE",
+   "name": "Kecskemét Air Base",
+   "town": "Kecskemét",
+   "kind": 1,
+   "latitude": 46.9175,
+   "longitude": 19.749201,
+   "elevation": 115
+  },
+  {
+   "code": "LHSN",
+   "name": "Szolnok Air Base",
+   "town": "Szolnok",
+   "kind": 1,
+   "latitude": 47.122897,
+   "longitude": 20.2355,
+   "elevation": 98
+  },
+  {
+   "code": "LHTA",
+   "name": "Taszár Air Base",
+   "town": "Taszár",
+   "kind": 1,
+   "latitude": 46.393101,
+   "longitude": 17.9175,
+   "elevation": 162
+  },
+  {
+   "code": "LHTL",
+   "name": "Tököl Airport",
+   "town": "Tököl",
+   "kind": 1,
+   "latitude": 47.345299,
+   "longitude": 18.980801,
+   "elevation": 97
+  },
+  {
+   "code": "LHAK",
+   "name": "Atkár Airfield",
+   "town": "Atkár",
+   "kind": 0,
+   "latitude": 47.720908,
+   "longitude": 19.904652,
+   "elevation": 113
+  },
+  {
+   "code": "LHBJ",
+   "name": "Baja Airfield",
+   "town": "Baja",
+   "kind": 0,
+   "latitude": 46.145347,
+   "longitude": 19.043172,
+   "elevation": 115
+  },
+  {
+   "code": "HU-0031",
+   "name": "Balatonederics Airfield",
+   "town": "Balatonederics",
+   "kind": 0,
+   "latitude": 46.784913,
+   "longitude": 17.378794,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0018",
+   "name": "Balatonfőkajár Airfield",
+   "town": "Balatonfőkajár",
+   "kind": 0,
+   "latitude": 47.0065,
+   "longitude": 18.21188,
+   "elevation": 0
+  },
+  {
+   "code": "LHBK",
+   "name": "Balatonkeresztúr Airfield",
+   "town": "Balatonkeresztúr",
+   "kind": 0,
+   "latitude": 46.693034,
+   "longitude": 17.397773,
+   "elevation": 103
+  },
+  {
+   "code": "HU-0025",
+   "name": "Balatonlelle Glider Field",
+   "town": "Balatonlelle",
+   "kind": 0,
+   "latitude": 46.760514,
+   "longitude": 17.689823,
+   "elevation": 129
+  },
+  {
+   "code": "HU-0056",
+   "name": "Balkány Airfield",
+   "town": "Balkány",
+   "kind": 0,
+   "latitude": 47.771461,
+   "longitude": 21.815028,
+   "elevation": 131
+  },
+  {
+   "code": "LHBL",
+   "name": "Ballószög Airfield",
+   "town": "Ballószög",
+   "kind": 0,
+   "latitude": 46.8618,
+   "longitude": 19.5566,
+   "elevation": 120
+  },
+  {
+   "code": "HU-0052",
+   "name": "Becsehely Airstrip",
+   "town": "Becsehely",
+   "kind": 0,
+   "latitude": 46.432148,
+   "longitude": 16.778913,
+   "elevation": 139
+  },
+  {
+   "code": "LHBI",
+   "name": "Biharkeresztes Airfield",
+   "town": "Biharkeresztes",
+   "kind": 0,
+   "latitude": 47.137425,
+   "longitude": 21.675425,
+   "elevation": 92
+  },
+  {
+   "code": "LHFC",
+   "name": "Bodmér-Felcsút Airfield",
+   "town": "Bodmér",
+   "kind": 0,
+   "latitude": 47.444629,
+   "longitude": 18.557102,
+   "elevation": 150
+  },
+  {
+   "code": "LHBS",
+   "name": "Budaörs Airfield",
+   "town": "Budaörs",
+   "kind": 0,
+   "latitude": 47.451099,
+   "longitude": 18.9806,
+   "elevation": 126
+  },
+  {
+   "code": "LHBO",
+   "name": "Bácsbokod Airfield",
+   "town": "Bácsbokod",
+   "kind": 0,
+   "latitude": 46.153445,
+   "longitude": 19.149051,
+   "elevation": 156
+  },
+  {
+   "code": "LHBT",
+   "name": "Bátonyterenye-Világosipuszta sportreptér",
+   "town": "",
+   "kind": 0,
+   "latitude": 48.025531,
+   "longitude": 19.805066,
+   "elevation": 265
+  },
+  {
+   "code": "LHBC",
+   "name": "Békéscsaba Airfield",
+   "town": "Békéscsaba",
+   "kind": 0,
+   "latitude": 46.677132,
+   "longitude": 21.161188,
+   "elevation": 87
+  },
+  {
+   "code": "LHBD",
+   "name": "Börgönd Airfield",
+   "town": "Székesfehérvár",
+   "kind": 0,
+   "latitude": 47.129833,
+   "longitude": 18.50029,
+   "elevation": 119
+  },
+  {
+   "code": "LHBF",
+   "name": "Bükfördö Airfield",
+   "town": "Bö",
+   "kind": 0,
+   "latitude": 47.3848,
+   "longitude": 16.80264,
+   "elevation": 166
+  },
+  {
+   "code": "LHCL",
+   "name": "Cegléd Airfield",
+   "town": "Cegléd",
+   "kind": 0,
+   "latitude": 47.162621,
+   "longitude": 19.877401,
+   "elevation": 96
+  },
+  {
+   "code": "HU-0012",
+   "name": "Cserszegtomaj-Hévíz Airfield",
+   "town": "Cserszegtomaj",
+   "kind": 0,
+   "latitude": 46.809114,
+   "longitude": 17.19974,
+   "elevation": 116
+  },
+  {
+   "code": "HU-0047",
+   "name": "Csikéria Airstrip",
+   "town": "Csikéria",
+   "kind": 0,
+   "latitude": 46.11381,
+   "longitude": 19.48895,
+   "elevation": 124
+  },
+  {
+   "code": "HU-0035",
+   "name": "Dunabogdány Airfield",
+   "town": "Dunabogdány",
+   "kind": 0,
+   "latitude": 47.774341,
+   "longitude": 19.062484,
+   "elevation": 115
+  },
+  {
+   "code": "LHDK",
+   "name": "Dunakeszi Airfield",
+   "town": "Dunakeszi",
+   "kind": 0,
+   "latitude": 47.613899,
+   "longitude": 19.143299,
+   "elevation": 121
+  },
+  {
+   "code": "LHDV",
+   "name": "Dunaújváros Airfield",
+   "town": "Dunaújváros",
+   "kind": 0,
+   "latitude": 46.895802,
+   "longitude": 18.9139,
+   "elevation": 120
+  },
+  {
+   "code": "LHDA",
+   "name": "Dáka Sport Airfield",
+   "town": "Dáka",
+   "kind": 0,
+   "latitude": 47.271801,
+   "longitude": 17.4105,
+   "elevation": 150
+  },
+  {
+   "code": "HU-0026",
+   "name": "Dány Airfield",
+   "town": "Dány",
+   "kind": 0,
+   "latitude": 47.500436,
+   "longitude": 19.504709,
+   "elevation": 180
+  },
+  {
+   "code": "HU-0044",
+   "name": "Dévaványa Airfield",
+   "town": "Dévaványa",
+   "kind": 0,
+   "latitude": 47.011512,
+   "longitude": 20.982331,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0062",
+   "name": "ESRE Glider Field",
+   "town": "",
+   "kind": 0,
+   "latitude": 47.43479,
+   "longitude": 18.78092,
+   "elevation": 0
+  },
+  {
+   "code": "LHER",
+   "name": "Eger Apolló Airfield",
+   "town": "Eger",
+   "kind": 0,
+   "latitude": 47.9052,
+   "longitude": 20.4055,
+   "elevation": 241
+  },
+  {
+   "code": "LHEM",
+   "name": "Esztergom Ernő Rubik Airfield",
+   "town": "Esztergom",
+   "kind": 0,
+   "latitude": 47.756811,
+   "longitude": 18.730459,
+   "elevation": 104
+  },
+  {
+   "code": "LHFH",
+   "name": "Farkashegy Airfield",
+   "town": "Farkashegy",
+   "kind": 0,
+   "latitude": 47.486196,
+   "longitude": 18.915263,
+   "elevation": 210
+  },
+  {
+   "code": "HU-0041",
+   "name": "Felsőráda Airstrip",
+   "town": "Felsőráda",
+   "kind": 0,
+   "latitude": 47.264102,
+   "longitude": 19.173974,
+   "elevation": 0
+  },
+  {
+   "code": "LHFM",
+   "name": "Fertőszentmiklós Airfield",
+   "town": "Fertőszentmiklós",
+   "kind": 0,
+   "latitude": 47.582802,
+   "longitude": 16.8454,
+   "elevation": 134
+  },
+  {
+   "code": "LHJT",
+   "name": "Földes Airfield",
+   "town": "Balatonfüred",
+   "kind": 0,
+   "latitude": 46.96852,
+   "longitude": 17.84473,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0039",
+   "name": "Gyomaendrőd",
+   "town": "",
+   "kind": 0,
+   "latitude": 46.9112958,
+   "longitude": 20.7615195,
+   "elevation": 0
+  },
+  {
+   "code": "LHBY",
+   "name": "Gyõrszentiván-Bõny Airfield",
+   "town": "Gyõrszentiván/Bõny",
+   "kind": 0,
+   "latitude": 47.6672,
+   "longitude": 17.784801,
+   "elevation": 149
+  },
+  {
+   "code": "LHGY",
+   "name": "Gyöngyös Pipishegy Airfield",
+   "town": "Gyöngyös",
+   "kind": 0,
+   "latitude": 47.814279,
+   "longitude": 19.976792,
+   "elevation": 351
+  },
+  {
+   "code": "LHGR",
+   "name": "Gyúró Airfield",
+   "town": "Gyúró",
+   "kind": 0,
+   "latitude": 47.391333,
+   "longitude": 18.756989,
+   "elevation": 195
+  },
+  {
+   "code": "LHGD",
+   "name": "Gödöllő Airfield",
+   "town": "Gödöllő",
+   "kind": 0,
+   "latitude": 47.571662,
+   "longitude": 19.336796,
+   "elevation": 218
+  },
+  {
+   "code": "LHHO",
+   "name": "Hajdúszoboszló Airfield",
+   "town": "Hajdúszoboszló",
+   "kind": 0,
+   "latitude": 47.459717,
+   "longitude": 21.390904,
+   "elevation": 102
+  },
+  {
+   "code": "LHHK",
+   "name": "Hajmáskér Airfield",
+   "town": "Hajmáskér",
+   "kind": 0,
+   "latitude": 47.142891,
+   "longitude": 17.997437,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0064",
+   "name": "Halászi Airstrip",
+   "town": "Halászi",
+   "kind": 0,
+   "latitude": 47.89016,
+   "longitude": 17.34828,
+   "elevation": 119
+  },
+  {
+   "code": "LHKU",
+   "name": "Hertelendy Kastély Field",
+   "town": "Kutas",
+   "kind": 0,
+   "latitude": 46.373168,
+   "longitude": 17.428007,
+   "elevation": 143
+  },
+  {
+   "code": "LHHH",
+   "name": "Hármashatárhegy Glider Field",
+   "town": "Budapest",
+   "kind": 0,
+   "latitude": 47.551503,
+   "longitude": 18.976386,
+   "elevation": 293
+  },
+  {
+   "code": "LHHM",
+   "name": "Hódmezővásárhely Airfield",
+   "town": "Hódmezővásárhely",
+   "kind": 0,
+   "latitude": 46.384444,
+   "longitude": 20.308333,
+   "elevation": 80
+  },
+  {
+   "code": "LHIN",
+   "name": "Inárcs Airfield",
+   "town": "Inárcs",
+   "kind": 0,
+   "latitude": 47.263641,
+   "longitude": 19.313225,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0083",
+   "name": "Jabapuszta Airstrip",
+   "town": "",
+   "kind": 0,
+   "latitude": 46.8025,
+   "longitude": 18.0257,
+   "elevation": 0
+  },
+  {
+   "code": "LHJK",
+   "name": "Jakabszállás Airfield",
+   "town": "Jakabszállás",
+   "kind": 0,
+   "latitude": 46.747855,
+   "longitude": 19.604754,
+   "elevation": 106
+  },
+  {
+   "code": "HU-0046",
+   "name": "Jászapáti Agricultural Airfield",
+   "town": "Jászapáti",
+   "kind": 0,
+   "latitude": 47.521857,
+   "longitude": 20.16257,
+   "elevation": 90
+  },
+  {
+   "code": "LHKT",
+   "name": "Kadarkút Airfield",
+   "town": "Kadarkút",
+   "kind": 0,
+   "latitude": 46.247418,
+   "longitude": 17.607822,
+   "elevation": 0
+  },
+  {
+   "code": "LHKV",
+   "name": "Kaposvar Kaposújlak Airfield",
+   "town": "Kaposújlak",
+   "kind": 0,
+   "latitude": 46.386398,
+   "longitude": 17.733479,
+   "elevation": 152
+  },
+  {
+   "code": "LHKD",
+   "name": "Kecskéd Airfield",
+   "town": "Kecskéd",
+   "kind": 0,
+   "latitude": 47.517121,
+   "longitude": 18.325024,
+   "elevation": 174
+  },
+  {
+   "code": "LHKH",
+   "name": "Kiskunfélegyháza Airfield",
+   "town": "Kiskunfélegyháza",
+   "kind": 0,
+   "latitude": 46.733101,
+   "longitude": 19.893299,
+   "elevation": 88
+  },
+  {
+   "code": "LHKF",
+   "name": "Kiskunhalas-Füzespuszta Airfield",
+   "town": "Kiskunhalas",
+   "kind": 0,
+   "latitude": 46.36935,
+   "longitude": 19.477426,
+   "elevation": 130
+  },
+  {
+   "code": "LHKK",
+   "name": "Kiskunlacháza Airfield",
+   "town": "Kiskunlacháza",
+   "kind": 0,
+   "latitude": 47.174484,
+   "longitude": 19.077501,
+   "elevation": 98
+  },
+  {
+   "code": "LHKI",
+   "name": "Kiskőrös-Akasztó Airfield",
+   "town": "Akasztó",
+   "kind": 0,
+   "latitude": 46.656791,
+   "longitude": 19.242997,
+   "elevation": 93
+  },
+  {
+   "code": "HU-0049",
+   "name": "Kislőd Airstrip",
+   "town": "Városlőd",
+   "kind": 0,
+   "latitude": 47.1336,
+   "longitude": 17.640073,
+   "elevation": 402
+  },
+  {
+   "code": "LHKM",
+   "name": "Kunmadaras Air Base",
+   "town": "Kunmadaras",
+   "kind": 0,
+   "latitude": 47.390839,
+   "longitude": 20.785009,
+   "elevation": 85
+  },
+  {
+   "code": "LHSV",
+   "name": "Kákahalom Airfield",
+   "town": "Szarvas",
+   "kind": 0,
+   "latitude": 46.803936,
+   "longitude": 20.527838,
+   "elevation": 78
+  },
+  {
+   "code": "LHLI",
+   "name": "Lipót Szigetköz Airfield",
+   "town": "Lipót",
+   "kind": 0,
+   "latitude": 47.8575,
+   "longitude": 17.448333,
+   "elevation": 115
+  },
+  {
+   "code": "LHMR",
+   "name": "Maklár Airfield",
+   "town": "Maklár",
+   "kind": 0,
+   "latitude": 47.811857,
+   "longitude": 20.422254,
+   "elevation": 129
+  },
+  {
+   "code": "HU-0063",
+   "name": "Martfű Airstrip",
+   "town": "",
+   "kind": 0,
+   "latitude": 47.01397,
+   "longitude": 20.28573,
+   "elevation": -1
+  },
+  {
+   "code": "LHMP",
+   "name": "Matkópuszta Airfield",
+   "town": "Matkópuszta",
+   "kind": 0,
+   "latitude": 46.800343,
+   "longitude": 19.68257,
+   "elevation": 112
+  },
+  {
+   "code": "HU-0032",
+   "name": "Mezőhegyes",
+   "town": "",
+   "kind": 0,
+   "latitude": 46.296989,
+   "longitude": 20.813389,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0043",
+   "name": "Mórahalom Airstrip",
+   "town": "Domaszék",
+   "kind": 0,
+   "latitude": 46.251378,
+   "longitude": 19.949197,
+   "elevation": 89
+  },
+  {
+   "code": "LHNK",
+   "name": "Nagykanizsa Airfield",
+   "town": "Nagykanizsa",
+   "kind": 0,
+   "latitude": 46.428304,
+   "longitude": 16.957569,
+   "elevation": 142
+  },
+  {
+   "code": "LHNS",
+   "name": "Nagyszénás",
+   "town": "Nagyszénás",
+   "kind": 0,
+   "latitude": 46.698056,
+   "longitude": 20.668611,
+   "elevation": 0
+  },
+  {
+   "code": "LHNY",
+   "name": "Nyíregyháza Airfield",
+   "town": "Nyíregyháza",
+   "kind": 0,
+   "latitude": 47.983898,
+   "longitude": 21.692301,
+   "elevation": 103
+  },
+  {
+   "code": "LHPK",
+   "name": "Papkutapuszta Airfield",
+   "town": "Papkutapuszta",
+   "kind": 0,
+   "latitude": 46.874977,
+   "longitude": 18.039036,
+   "elevation": 140
+  },
+  {
+   "code": "LHPL",
+   "name": "Pilis Airfield",
+   "town": "",
+   "kind": 0,
+   "latitude": 47.30361,
+   "longitude": 19.52895,
+   "elevation": 0
+  },
+  {
+   "code": "LHFP",
+   "name": "Piuszpuszta Airfield",
+   "town": "Fertőrákos",
+   "kind": 0,
+   "latitude": 47.744444,
+   "longitude": 16.614167,
+   "elevation": 148
+  },
+  {
+   "code": "LHPC",
+   "name": "Pusztacsalád Airfield",
+   "town": "Pusztacsalád",
+   "kind": 0,
+   "latitude": 47.493935,
+   "longitude": 16.897216,
+   "elevation": 151
+  },
+  {
+   "code": "LHPS",
+   "name": "Pusztaszer Airfield",
+   "town": "Pusztaszer",
+   "kind": 0,
+   "latitude": 46.57687,
+   "longitude": 19.99022,
+   "elevation": 89
+  },
+  {
+   "code": "LHPW",
+   "name": "Pusztaszer West Airfield",
+   "town": "Pusztaszer",
+   "kind": 0,
+   "latitude": 46.546667,
+   "longitude": 19.96,
+   "elevation": 0
+  },
+  {
+   "code": "LHPA",
+   "name": "Pápa Air Base",
+   "town": "Pápa",
+   "kind": 0,
+   "latitude": 47.363602,
+   "longitude": 17.500799,
+   "elevation": 142
+  },
+  {
+   "code": "HU-0028",
+   "name": "Pásztó-Hasznos repülőtér",
+   "town": "Pásztó",
+   "kind": 0,
+   "latitude": 47.9327379,
+   "longitude": 19.7747449,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0020",
+   "name": "Rétság Airfield",
+   "town": "Rétság",
+   "kind": 0,
+   "latitude": 47.932748,
+   "longitude": 19.122283,
+   "elevation": 219
+  },
+  {
+   "code": "LHSI",
+   "name": "Sitke Airfield",
+   "town": "Sitke",
+   "kind": 0,
+   "latitude": 47.234558,
+   "longitude": 17.027178,
+   "elevation": 0
+  },
+  {
+   "code": "LHSK",
+   "name": "Siófok-Kiliti Airfield",
+   "town": "Siófok-Kiliti",
+   "kind": 0,
+   "latitude": 46.856899,
+   "longitude": 18.0958,
+   "elevation": 127
+  },
+  {
+   "code": "HU-0051",
+   "name": "Soltvadkert Sports Aerodrome",
+   "town": "",
+   "kind": 0,
+   "latitude": 46.57223,
+   "longitude": 19.42941,
+   "elevation": 0
+  },
+  {
+   "code": "LHSU",
+   "name": "Surjány Airfield",
+   "town": "Törökszentmiklós",
+   "kind": 0,
+   "latitude": 47.199968,
+   "longitude": 20.481934,
+   "elevation": 86
+  },
+  {
+   "code": "LHSB",
+   "name": "Szabadszállás-Balázspuszta Airfield",
+   "town": "Szabadszállás",
+   "kind": 0,
+   "latitude": 46.900278,
+   "longitude": 19.366389,
+   "elevation": 99
+  },
+  {
+   "code": "LHST",
+   "name": "Szatymaz Airfield",
+   "town": "Szatymaz",
+   "kind": 0,
+   "latitude": 46.322651,
+   "longitude": 20.053209,
+   "elevation": 77
+  },
+  {
+   "code": "LHUD",
+   "name": "Szeged Airport",
+   "town": "Szeged",
+   "kind": 0,
+   "latitude": 46.245127,
+   "longitude": 20.092217,
+   "elevation": 76
+  },
+  {
+   "code": "LHSZ",
+   "name": "Szentes Aerodrome",
+   "town": "Szentes",
+   "kind": 0,
+   "latitude": 46.612511,
+   "longitude": 20.283197,
+   "elevation": 79
+  },
+  {
+   "code": "LHSA",
+   "name": "Szentkirályszabadja Airfield",
+   "town": "Szentkirályszabadja",
+   "kind": 0,
+   "latitude": 47.0779,
+   "longitude": 17.968399,
+   "elevation": 280
+  },
+  {
+   "code": "LHSS",
+   "name": "Szolnok-Szandai Airfield",
+   "town": "Szolnok",
+   "kind": 0,
+   "latitude": 47.142879,
+   "longitude": 20.197313,
+   "elevation": 81
+  },
+  {
+   "code": "LHSY",
+   "name": "Szombathely Airfield",
+   "town": "Szombathely",
+   "kind": 0,
+   "latitude": 47.279999,
+   "longitude": 16.6264,
+   "elevation": 223
+  },
+  {
+   "code": "HU-0036",
+   "name": "Sárospatak Airfield",
+   "town": "Sárospatak",
+   "kind": 0,
+   "latitude": 48.318035,
+   "longitude": 21.586117,
+   "elevation": 96
+  },
+  {
+   "code": "HU-0070",
+   "name": "Sülysáp Airfield",
+   "town": "Sülysáp",
+   "kind": 0,
+   "latitude": 47.49786,
+   "longitude": 19.4594,
+   "elevation": 178
+  },
+  {
+   "code": "LHTP",
+   "name": "Tapolca Airfield",
+   "town": "Tapolca",
+   "kind": 0,
+   "latitude": 46.8687,
+   "longitude": 17.407322,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0061",
+   "name": "Telekgerendás Airfield",
+   "town": "",
+   "kind": 0,
+   "latitude": 46.65295,
+   "longitude": 20.96272,
+   "elevation": 0
+  },
+  {
+   "code": "LHTM",
+   "name": "Tápiószentmárton Airfield",
+   "town": "Tápiószentmárton",
+   "kind": 0,
+   "latitude": 47.313865,
+   "longitude": 19.773853,
+   "elevation": 101
+  },
+  {
+   "code": "HU-0054",
+   "name": "Tótvázsony Airfield",
+   "town": "Tótvázsony",
+   "kind": 0,
+   "latitude": 47.03787,
+   "longitude": 17.78407,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0071",
+   "name": "Velence Airstrip UL",
+   "town": "Velence",
+   "kind": 0,
+   "latitude": 47.25452,
+   "longitude": 18.64159,
+   "elevation": 126
+  },
+  {
+   "code": "LHVE",
+   "name": "Veresegyház Airfield",
+   "town": "Veresegyház",
+   "kind": 0,
+   "latitude": 47.638107,
+   "longitude": 19.255007,
+   "elevation": 0
+  },
+  {
+   "code": "HU-0027",
+   "name": "Zalacsány Airfield",
+   "town": "",
+   "kind": 0,
+   "latitude": 46.79941,
+   "longitude": 17.11188,
+   "elevation": 116
+  },
+  {
+   "code": "LHZA",
+   "name": "Zalaegerszeg Andráshida Airfield",
+   "town": "Zalaegerszeg",
+   "kind": 0,
+   "latitude": 46.884701,
+   "longitude": 16.7889,
+   "elevation": 188
+  },
+  {
+   "code": "LHZK",
+   "name": "Zalakaros Airfield",
+   "town": "Zalakaros",
+   "kind": 0,
+   "latitude": 46.5539,
+   "longitude": 17.15118,
+   "elevation": 113
+  },
+  {
+   "code": "HU-0055",
+   "name": "Zirc-Tündérmajor Repülőtér",
+   "town": "",
+   "kind": 0,
+   "latitude": 47.259864,
+   "longitude": 17.838192,
+   "elevation": 0
+  },
+  {
+   "code": "LHUH",
+   "name": "Úrhida",
+   "town": "Úrhida",
+   "kind": 0,
+   "latitude": 47.128198,
+   "longitude": 18.312986,
+   "elevation": 193
+  },
+  {
+   "code": "LHOY",
+   "name": "Őcsény Airfield",
+   "town": "Őcsény",
+   "kind": 0,
+   "latitude": 46.306138,
+   "longitude": 18.767386,
+   "elevation": 90
+  }
+ ]
+}

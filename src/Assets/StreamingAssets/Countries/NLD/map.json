@@ -1,0 +1,470 @@
+{
+ "code": "NLD",
+ "name": "Netherlands",
+ "zoom": 10,
+ "tileX": 520,
+ "tileY": 329,
+ "tilesX": 14,
+ "tilesY": 17,
+ "west": 3.349415,
+ "south": 50.74755,
+ "east": 7.198506,
+ "north": 53.558092,
+ "towns": [
+  {
+   "name": "The Hague",
+   "latitude": 52.080037,
+   "longitude": 4.269961,
+   "population": 1406000
+  },
+  {
+   "name": "Amsterdam",
+   "latitude": 52.351915,
+   "longitude": 4.914694,
+   "population": 1031000
+  },
+  {
+   "name": "Rotterdam",
+   "latitude": 51.921915,
+   "longitude": 4.478029,
+   "population": 1005000
+  },
+  {
+   "name": "Utrecht",
+   "latitude": 52.100346,
+   "longitude": 5.120039,
+   "population": 640000
+  },
+  {
+   "name": "Eindhoven",
+   "latitude": 51.429973,
+   "longitude": 5.500015,
+   "population": 398053
+  },
+  {
+   "name": "Haarlem",
+   "latitude": 52.380432,
+   "longitude": 4.629991,
+   "population": 349957
+  },
+  {
+   "name": "Groningen",
+   "latitude": 53.220407,
+   "longitude": 6.580001,
+   "population": 216688
+  },
+  {
+   "name": "Arnhem",
+   "latitude": 51.987996,
+   "longitude": 5.923,
+   "population": 141674
+  },
+  {
+   "name": "'s-Hertogenbosch",
+   "latitude": 51.683337,
+   "longitude": 5.316661,
+   "population": 134520
+  },
+  {
+   "name": "Leeuwarden",
+   "latitude": 53.250379,
+   "longitude": 5.783357,
+   "population": 125778
+  },
+  {
+   "name": "Maastricht",
+   "latitude": 50.852997,
+   "longitude": 5.677003,
+   "population": 122378
+  },
+  {
+   "name": "Zwolle",
+   "latitude": 52.524,
+   "longitude": 6.096997,
+   "population": 111805
+  },
+  {
+   "name": "Assen",
+   "latitude": 53.000001,
+   "longitude": 6.550003,
+   "population": 62237
+  },
+  {
+   "name": "Middelburg",
+   "latitude": 51.501996,
+   "longitude": 3.61,
+   "population": 46485
+  }
+ ],
+ "airports": [
+  {
+   "code": "EHAM",
+   "name": "Amsterdam Airport Schiphol",
+   "town": "Amsterdam",
+   "kind": 2,
+   "latitude": 52.308601,
+   "longitude": 4.76389,
+   "elevation": -3
+  },
+  {
+   "code": "EHEH",
+   "name": "Eindhoven Airport",
+   "town": "Eindhoven",
+   "kind": 2,
+   "latitude": 51.4500999451,
+   "longitude": 5.37452983856,
+   "elevation": 23
+  },
+  {
+   "code": "EHGG",
+   "name": "Groningen Airport Eelde",
+   "town": "Groningen",
+   "kind": 2,
+   "latitude": 53.119107,
+   "longitude": 6.577652,
+   "elevation": 5
+  },
+  {
+   "code": "EHBK",
+   "name": "Maastricht Aachen Airport",
+   "town": "Maastricht",
+   "kind": 2,
+   "latitude": 50.911087,
+   "longitude": 5.769401,
+   "elevation": 114
+  },
+  {
+   "code": "EHRD",
+   "name": "Rotterdam The Hague Airport",
+   "town": "Rotterdam",
+   "kind": 2,
+   "latitude": 51.956902,
+   "longitude": 4.43722,
+   "elevation": -5
+  },
+  {
+   "code": "EHKD",
+   "name": "De Kooy Airfield / Den Helder Naval Air Station",
+   "town": "Den Helder",
+   "kind": 1,
+   "latitude": 52.923401,
+   "longitude": 4.78062,
+   "elevation": 1
+  },
+  {
+   "code": "EHDL",
+   "name": "Deelen Air Base",
+   "town": "Arnhem",
+   "kind": 1,
+   "latitude": 52.0606,
+   "longitude": 5.87306,
+   "elevation": 48
+  },
+  {
+   "code": "EHGR",
+   "name": "Gilze Rijen Air Base",
+   "town": "Rijen",
+   "kind": 1,
+   "latitude": 51.567402,
+   "longitude": 4.93183,
+   "elevation": 15
+  },
+  {
+   "code": "EHBD",
+   "name": "Kempen Airport Budel",
+   "town": "Weert",
+   "kind": 1,
+   "latitude": 51.255299,
+   "longitude": 5.60139,
+   "elevation": 35
+  },
+  {
+   "code": "EHLW",
+   "name": "Leeuwarden Air Base",
+   "town": "Leeuwarden",
+   "kind": 1,
+   "latitude": 53.228599548339844,
+   "longitude": 5.760560035705566,
+   "elevation": 1
+  },
+  {
+   "code": "EHLE",
+   "name": "Lelystad Airport",
+   "town": "Lelystad",
+   "kind": 1,
+   "latitude": 52.453188,
+   "longitude": 5.514622,
+   "elevation": -4
+  },
+  {
+   "code": "EHTW",
+   "name": "Twente Airport",
+   "town": "Enschede",
+   "kind": 1,
+   "latitude": 52.275833,
+   "longitude": 6.889167,
+   "elevation": 35
+  },
+  {
+   "code": "EHVK",
+   "name": "Volkel Air Base",
+   "town": "Uden",
+   "kind": 1,
+   "latitude": 51.657222,
+   "longitude": 5.707778,
+   "elevation": 22
+  },
+  {
+   "code": "EHWO",
+   "name": "Woensdrecht Air Base",
+   "town": "Hoogerheide",
+   "kind": 1,
+   "latitude": 51.4491,
+   "longitude": 4.34203,
+   "elevation": 19
+  },
+  {
+   "code": "EHAL",
+   "name": "Ameland Airport Ballum",
+   "town": "Ballum",
+   "kind": 0,
+   "latitude": 53.453612,
+   "longitude": 5.678396,
+   "elevation": 3
+  },
+  {
+   "code": "NL-0027",
+   "name": "Axel Glidersite",
+   "town": "Terneuzen",
+   "kind": 0,
+   "latitude": 51.255556,
+   "longitude": 3.891389,
+   "elevation": 6
+  },
+  {
+   "code": "EHSE",
+   "name": "Breda International Airport",
+   "town": "Hoeven",
+   "kind": 0,
+   "latitude": 51.554901,
+   "longitude": 4.553003,
+   "elevation": 9
+  },
+  {
+   "code": "NL-0029",
+   "name": "Castricum Glidersite",
+   "town": "Castricum",
+   "kind": 0,
+   "latitude": 52.536667,
+   "longitude": 4.626667,
+   "elevation": 6
+  },
+  {
+   "code": "NL-0030",
+   "name": "De Voorst Glidersite",
+   "town": "Marknesse",
+   "kind": 0,
+   "latitude": 52.684722,
+   "longitude": 5.910556,
+   "elevation": 0
+  },
+  {
+   "code": "EHDR",
+   "name": "Drachten Airfield",
+   "town": "Drachten",
+   "kind": 0,
+   "latitude": 53.117933,
+   "longitude": 6.127324,
+   "elevation": 4
+  },
+  {
+   "code": "NL-0031",
+   "name": "Haamstede Glidersite",
+   "town": "Burgh-Haamstede",
+   "kind": 0,
+   "latitude": 51.708889,
+   "longitude": 3.712222,
+   "elevation": 5
+  },
+  {
+   "code": "EHHV",
+   "name": "Hilversum Airfield",
+   "town": "Hilversum",
+   "kind": 0,
+   "latitude": 52.191898,
+   "longitude": 5.14694,
+   "elevation": 1
+  },
+  {
+   "code": "EHHO",
+   "name": "Hoogeveen Airfield",
+   "town": "Hoogeveen",
+   "kind": 0,
+   "latitude": 52.730801,
+   "longitude": 6.51611,
+   "elevation": 12
+  },
+  {
+   "code": "EHLV",
+   "name": "Langeveld Glidersite",
+   "town": "Noordwijk",
+   "kind": 0,
+   "latitude": 52.297387,
+   "longitude": 4.511962,
+   "elevation": 3
+  },
+  {
+   "code": "NL-0023",
+   "name": "Malden Glider Airfield",
+   "town": "Heumen",
+   "kind": 0,
+   "latitude": 51.785259,
+   "longitude": 5.88099,
+   "elevation": 27
+  },
+  {
+   "code": "EHMZ",
+   "name": "Midden-Zeeland Airfield",
+   "town": "Middelburg",
+   "kind": 0,
+   "latitude": 51.512199,
+   "longitude": 3.73111,
+   "elevation": 2
+  },
+  {
+   "code": "EHMM",
+   "name": "Middenmeer Airfield",
+   "town": "Middenmeer",
+   "kind": 0,
+   "latitude": 52.814876,
+   "longitude": 5.021245,
+   "elevation": -4
+  },
+  {
+   "code": "NL-0034",
+   "name": "Nistelrode Glidersite",
+   "town": "Bernheze",
+   "kind": 0,
+   "latitude": 51.683333,
+   "longitude": 5.549444,
+   "elevation": 9
+  },
+  {
+   "code": "NL-0052",
+   "name": "Noordkop Glidersite",
+   "town": "Slootdorp",
+   "kind": 0,
+   "latitude": 52.89512,
+   "longitude": 5.004628,
+   "elevation": 1
+  },
+  {
+   "code": "EHOW",
+   "name": "Oostwold Airfield",
+   "town": "Oostwold",
+   "kind": 0,
+   "latitude": 53.208775,
+   "longitude": 7.033053,
+   "elevation": 0
+  },
+  {
+   "code": "NL-0075",
+   "name": "Royal Dutch Aerospace Center",
+   "town": "Marknesse",
+   "kind": 0,
+   "latitude": 52.680884,
+   "longitude": 5.922704,
+   "elevation": 0
+  },
+  {
+   "code": "NL-0076",
+   "name": "Salland Glider Field",
+   "town": "Lemelerveld",
+   "kind": 0,
+   "latitude": 52.468333,
+   "longitude": 6.333333,
+   "elevation": 3
+  },
+  {
+   "code": "NL-0035",
+   "name": "Schinveld Glidersite",
+   "town": "Onderbanken",
+   "kind": 0,
+   "latitude": 50.980833,
+   "longitude": 5.998611,
+   "elevation": 55
+  },
+  {
+   "code": "NL-0143",
+   "name": "Slootdorp Glidersite",
+   "town": "Hollands Kroon",
+   "kind": 0,
+   "latitude": 52.8353,
+   "longitude": 4.95056,
+   "elevation": 2
+  },
+  {
+   "code": "NL-0050",
+   "name": "Soesterberg Glidersite",
+   "town": "Soesterberg",
+   "kind": 0,
+   "latitude": 52.133889,
+   "longitude": 5.264167,
+   "elevation": 20
+  },
+  {
+   "code": "EHST",
+   "name": "Stadskanaal Airfield",
+   "town": "Stadskanaal",
+   "kind": 0,
+   "latitude": 52.9986,
+   "longitude": 7.02278,
+   "elevation": 4
+  },
+  {
+   "code": "EHTL",
+   "name": "Terlet Glidersite",
+   "town": "Arnhem",
+   "kind": 0,
+   "latitude": 52.057201,
+   "longitude": 5.92444,
+   "elevation": 84
+  },
+  {
+   "code": "EHTE",
+   "name": "Teuge Airport",
+   "town": "Deventer",
+   "kind": 0,
+   "latitude": 52.242764,
+   "longitude": 6.050004,
+   "elevation": 5
+  },
+  {
+   "code": "EHTX",
+   "name": "Texel International Airport",
+   "town": "De Cocksdorp",
+   "kind": 0,
+   "latitude": 53.114962,
+   "longitude": 4.830552,
+   "elevation": 1
+  },
+  {
+   "code": "NL-0036",
+   "name": "Veendam Glidersite",
+   "town": "Veendam",
+   "kind": 0,
+   "latitude": 53.084444,
+   "longitude": 6.823611,
+   "elevation": 0
+  },
+  {
+   "code": "NL-0037",
+   "name": "Venlo Glidersite",
+   "town": "Venlo",
+   "kind": 0,
+   "latitude": 51.363056,
+   "longitude": 6.216111,
+   "elevation": 44
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "size": 4096,
+  "cellSize": 15.685963433126783,
+  "zoom": 13,
+  "tileX": 5850,
+  "tileY": 3656,
+  "tiles": 26,
+  "sunAzimuth": 240.0,
+  "sunElevation": 30.0,
+  "datum": -3000
+}

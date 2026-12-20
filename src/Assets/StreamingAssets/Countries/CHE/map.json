@@ -1,0 +1,806 @@
+{
+ "code": "CHE",
+ "name": "Switzerland",
+ "zoom": 10,
+ "tileX": 528,
+ "tileY": 355,
+ "tilesX": 15,
+ "tilesY": 12,
+ "west": 5.954809,
+ "south": 45.820718,
+ "east": 10.466627,
+ "north": 47.801166,
+ "towns": [
+  {
+   "name": "Geneva",
+   "latitude": 46.210008,
+   "longitude": 6.140028,
+   "population": 1240000
+  },
+  {
+   "name": "Zürich",
+   "latitude": 47.381934,
+   "longitude": 8.548064,
+   "population": 1108000
+  },
+  {
+   "name": "Basel",
+   "latitude": 47.580389,
+   "longitude": 7.590017,
+   "population": 830000
+  },
+  {
+   "name": "Bern",
+   "latitude": 46.916683,
+   "longitude": 7.466976,
+   "population": 275329
+  },
+  {
+   "name": "Lausanne",
+   "latitude": 46.530427,
+   "longitude": 6.650023,
+   "population": 265702
+  },
+  {
+   "name": "Luzern",
+   "latitude": 47.050421,
+   "longitude": 8.280001,
+   "population": 250000
+  },
+  {
+   "name": "Lugano",
+   "latitude": 46.000382,
+   "longitude": 8.966677,
+   "population": 105388
+  },
+  {
+   "name": "Biel",
+   "latitude": 47.16659,
+   "longitude": 7.250038,
+   "population": 78708
+  },
+  {
+   "name": "Saint Gallen",
+   "latitude": 47.422998,
+   "longitude": 9.361999,
+   "population": 70572
+  },
+  {
+   "name": "Chur",
+   "latitude": 46.85002,
+   "longitude": 9.50003,
+   "population": 38293
+  },
+  {
+   "name": "Schaffhausen",
+   "latitude": 47.706003,
+   "longitude": 8.632999,
+   "population": 33863
+  },
+  {
+   "name": "Fribourg",
+   "latitude": 46.8,
+   "longitude": 7.149997,
+   "population": 32827
+  },
+  {
+   "name": "Neuchâtel",
+   "latitude": 46.998999,
+   "longitude": 6.922999,
+   "population": 31270
+  },
+  {
+   "name": "Sion",
+   "latitude": 46.239003,
+   "longitude": 7.354,
+   "population": 28045
+  },
+  {
+   "name": "Zug",
+   "latitude": 47.178999,
+   "longitude": 8.487001,
+   "population": 23435
+  },
+  {
+   "name": "Frauenfeld",
+   "latitude": 47.567997,
+   "longitude": 9.108001,
+   "population": 21979
+  },
+  {
+   "name": "Bellinzona",
+   "latitude": 46.197,
+   "longitude": 9.019999,
+   "population": 16572
+  },
+  {
+   "name": "Aarau",
+   "latitude": 47.390004,
+   "longitude": 8.034004,
+   "population": 15501
+  },
+  {
+   "name": "Herisau",
+   "latitude": 47.383299,
+   "longitude": 9.283303,
+   "population": 15438
+  },
+  {
+   "name": "Solothurn",
+   "latitude": 47.212002,
+   "longitude": 7.536997,
+   "population": 14853
+  },
+  {
+   "name": "Schwyz",
+   "latitude": 47.019996,
+   "longitude": 8.648002,
+   "population": 14177
+  },
+  {
+   "name": "Liestal",
+   "latitude": 47.483001,
+   "longitude": 7.737004,
+   "population": 12832
+  },
+  {
+   "name": "Delémont",
+   "latitude": 47.369997,
+   "longitude": 7.345,
+   "population": 11315
+  },
+  {
+   "name": "Sarnen",
+   "latitude": 46.899,
+   "longitude": 8.243002,
+   "population": 9410
+  },
+  {
+   "name": "Altdorf",
+   "latitude": 46.879002,
+   "longitude": 8.638003,
+   "population": 8678
+  },
+  {
+   "name": "Stans",
+   "latitude": 46.950003,
+   "longitude": 8.383303,
+   "population": 7475
+  },
+  {
+   "name": "Glarus",
+   "latitude": 47.050002,
+   "longitude": 9.0667,
+   "population": 5681
+  },
+  {
+   "name": "Appenzell",
+   "latitude": 47.333304,
+   "longitude": 9.416701,
+   "population": 5649
+  }
+ ],
+ "airports": [
+  {
+   "code": "LFSB",
+   "name": "EuroAirport Basel–Mulhouse–Freiburg",
+   "town": "Bâle / Mulhouse",
+   "kind": 2,
+   "latitude": 47.60068,
+   "longitude": 7.521117,
+   "elevation": 270
+  },
+  {
+   "code": "LSGG",
+   "name": "Geneva International Airport",
+   "town": "Geneva",
+   "kind": 2,
+   "latitude": 46.238098,
+   "longitude": 6.10895,
+   "elevation": 430
+  },
+  {
+   "code": "LSZH",
+   "name": "Zürich Airport",
+   "town": "Zurich",
+   "kind": 2,
+   "latitude": 47.458056,
+   "longitude": 8.548056,
+   "elevation": 432
+  },
+  {
+   "code": "LSMA",
+   "name": "Alpnach Air Base",
+   "town": "Alpnach",
+   "kind": 1,
+   "latitude": 46.943901,
+   "longitude": 8.28417,
+   "elevation": 445
+  },
+  {
+   "code": "LSZB",
+   "name": "Bern Airport",
+   "town": "Bern",
+   "kind": 1,
+   "latitude": 46.912736,
+   "longitude": 7.498819,
+   "elevation": 509
+  },
+  {
+   "code": "LSMD",
+   "name": "Dübendorf Air Base",
+   "town": "Zurich",
+   "kind": 1,
+   "latitude": 47.398602,
+   "longitude": 8.64823,
+   "elevation": 448
+  },
+  {
+   "code": "LSME",
+   "name": "Emmen Air Base",
+   "town": "Emmen",
+   "kind": 1,
+   "latitude": 47.092444,
+   "longitude": 8.305184,
+   "elevation": 427
+  },
+  {
+   "code": "LSZS",
+   "name": "Engadin Airport",
+   "town": "Samedan",
+   "kind": 1,
+   "latitude": 46.5341,
+   "longitude": 9.88411,
+   "elevation": 1707
+  },
+  {
+   "code": "LSZG",
+   "name": "Grenchen Airfield",
+   "town": "Grenchen",
+   "kind": 1,
+   "latitude": 47.181599,
+   "longitude": 7.41719,
+   "elevation": 430
+  },
+  {
+   "code": "LSGC",
+   "name": "Les Eplatures Airport",
+   "town": "La Chaux-de-Fonds",
+   "kind": 1,
+   "latitude": 47.083900451699996,
+   "longitude": 6.792840003970001,
+   "elevation": 1027
+  },
+  {
+   "code": "LSZA",
+   "name": "Lugano Airport",
+   "town": "Agno",
+   "kind": 1,
+   "latitude": 46.004299,
+   "longitude": 8.91058,
+   "elevation": 279
+  },
+  {
+   "code": "LSMP",
+   "name": "Payerne Air Base",
+   "town": "Payerne",
+   "kind": 1,
+   "latitude": 46.8432,
+   "longitude": 6.91506,
+   "elevation": 447
+  },
+  {
+   "code": "LSZR",
+   "name": "Sankt Gallen Altenrhein Airport",
+   "town": "St. Gallen",
+   "kind": 1,
+   "latitude": 47.485001,
+   "longitude": 9.56077,
+   "elevation": 398
+  },
+  {
+   "code": "LSGS",
+   "name": "Sion Airport",
+   "town": "Sion",
+   "kind": 1,
+   "latitude": 46.219166,
+   "longitude": 7.326944,
+   "elevation": 482
+  },
+  {
+   "code": "LSYZ",
+   "name": "Altiport du Glacier de Tsanfleuron",
+   "town": "Savièse",
+   "kind": 0,
+   "latitude": 46.320653,
+   "longitude": 7.23288,
+   "elevation": 0
+  },
+  {
+   "code": "CH-0003",
+   "name": "Altisurface du Glacier de Prasfleuri",
+   "town": "",
+   "kind": 0,
+   "latitude": 46.064289,
+   "longitude": 7.354317,
+   "elevation": 0
+  },
+  {
+   "code": "LSPM",
+   "name": "Ambri Airport",
+   "town": "Quinto",
+   "kind": 0,
+   "latitude": 46.512501,
+   "longitude": 8.68978,
+   "elevation": 988
+  },
+  {
+   "code": "LSPA",
+   "name": "Amlikon Airfield",
+   "town": "Amlikon",
+   "kind": 0,
+   "latitude": 47.573983,
+   "longitude": 9.047785,
+   "elevation": 418
+  },
+  {
+   "code": "LSZE",
+   "name": "Bad Ragaz Airfield",
+   "town": "Bad Ragaz",
+   "kind": 0,
+   "latitude": 47.014904,
+   "longitude": 9.481815,
+   "elevation": 493
+  },
+  {
+   "code": "LSTB",
+   "name": "Bellechasse Airfield",
+   "town": "Sugiez",
+   "kind": 0,
+   "latitude": 46.979315,
+   "longitude": 7.13253,
+   "elevation": 433
+  },
+  {
+   "code": "LSGB",
+   "name": "Bex Airfield",
+   "town": "Bex",
+   "kind": 0,
+   "latitude": 46.258301,
+   "longitude": 6.98639,
+   "elevation": 400
+  },
+  {
+   "code": "LSZP",
+   "name": "Biel-Kappelen Airfield",
+   "town": "Kappelen",
+   "kind": 0,
+   "latitude": 47.088242,
+   "longitude": 7.289055,
+   "elevation": 438
+  },
+  {
+   "code": "LSZF",
+   "name": "Birrfeld Airfield",
+   "town": "Lupfig",
+   "kind": 0,
+   "latitude": 47.4436,
+   "longitude": 8.23361,
+   "elevation": 396
+  },
+  {
+   "code": "LSZQ",
+   "name": "Bressaucourt Airfield",
+   "town": "Bressaucourt",
+   "kind": 0,
+   "latitude": 47.392408,
+   "longitude": 7.028956,
+   "elevation": 569
+  },
+  {
+   "code": "LSZC",
+   "name": "Buochs Airport",
+   "town": "Buochs",
+   "kind": 0,
+   "latitude": 46.974444,
+   "longitude": 8.396944,
+   "elevation": 450
+  },
+  {
+   "code": "LSZU",
+   "name": "Buttwil Airfield",
+   "town": "Buttwil",
+   "kind": 0,
+   "latitude": 47.264702,
+   "longitude": 8.3025,
+   "elevation": 723
+  },
+  {
+   "code": "LSVD",
+   "name": "Clariden-Hüfifirn Mountain Landing Site",
+   "town": "Plateau nördlich Planurahütte",
+   "kind": 0,
+   "latitude": 46.821944,
+   "longitude": 8.880277,
+   "elevation": 0
+  },
+  {
+   "code": "LSZJ",
+   "name": "Courtelary Airfield",
+   "town": "Courtelary",
+   "kind": 0,
+   "latitude": 47.183374,
+   "longitude": 7.09085,
+   "elevation": 685
+  },
+  {
+   "code": "LSYQ",
+   "name": "Croix de Coeur Altiport",
+   "town": "Riddes",
+   "kind": 0,
+   "latitude": 46.123348,
+   "longitude": 7.234131,
+   "elevation": 2160
+  },
+  {
+   "code": "LSPD",
+   "name": "Dittingen Airfield",
+   "town": "Dittingen",
+   "kind": 0,
+   "latitude": 47.438599,
+   "longitude": 7.49139,
+   "elevation": 536
+  },
+  {
+   "code": "LSGE",
+   "name": "Ecuvillens Airfield",
+   "town": "Ecuvillens",
+   "kind": 0,
+   "latitude": 46.755279,
+   "longitude": 7.075746,
+   "elevation": 699
+  },
+  {
+   "code": "LSZI",
+   "name": "Fricktal-Schupfart Airfield",
+   "town": "Schupfart",
+   "kind": 0,
+   "latitude": 47.5089,
+   "longitude": 7.95,
+   "elevation": 545
+  },
+  {
+   "code": "LSYX",
+   "name": "Glacier du Trient Mountain Landing Site",
+   "town": "Firnrand",
+   "kind": 0,
+   "latitude": 45.9883,
+   "longitude": 7.0425,
+   "elevation": 0
+  },
+  {
+   "code": "LSZN",
+   "name": "Hausen am Albis Airfield",
+   "town": "Hausen am Albis",
+   "kind": 0,
+   "latitude": 47.238602,
+   "longitude": 8.51556,
+   "elevation": 588
+  },
+  {
+   "code": "LSYK",
+   "name": "Kanderfirn Mountain Landing Site",
+   "town": "West of Mutthorn hut",
+   "kind": 0,
+   "latitude": 46.485833,
+   "longitude": 7.828333,
+   "elevation": 0
+  },
+  {
+   "code": "LSPG",
+   "name": "Kägiswil Airfield",
+   "town": "Sarnen",
+   "kind": 0,
+   "latitude": 46.908298,
+   "longitude": 8.25417,
+   "elevation": 465
+  },
+  {
+   "code": "LSGP",
+   "name": "La Côte Airfield",
+   "town": "La Côte",
+   "kind": 0,
+   "latitude": 46.406399,
+   "longitude": 6.25806,
+   "elevation": 412
+  },
+  {
+   "code": "LSGT",
+   "name": "La Gruyère  Airfield",
+   "town": "Epagny",
+   "kind": 0,
+   "latitude": 46.5942,
+   "longitude": 7.09444,
+   "elevation": 688
+  },
+  {
+   "code": "LSPL",
+   "name": "Langenthal Airfield",
+   "town": "Bleienbach",
+   "kind": 0,
+   "latitude": 47.18281,
+   "longitude": 7.741191,
+   "elevation": 480
+  },
+  {
+   "code": "LSGL",
+   "name": "Lausanne la Blécherette Airport",
+   "town": "Lausanne",
+   "kind": 0,
+   "latitude": 46.54509,
+   "longitude": 6.616629,
+   "elevation": 622
+  },
+  {
+   "code": "LSYI",
+   "name": "Limmerenfirn Mountain Landing Site",
+   "town": "Oberer Firnrand",
+   "kind": 0,
+   "latitude": 46.810556,
+   "longitude": 8.967778,
+   "elevation": 0
+  },
+  {
+   "code": "LSZL",
+   "name": "Locarno Airport",
+   "town": "Locarno",
+   "kind": 0,
+   "latitude": 46.162535,
+   "longitude": 8.878908,
+   "elevation": 198
+  },
+  {
+   "code": "LSPR",
+   "name": "Lodrino Air Base",
+   "town": "Lodrino",
+   "kind": 0,
+   "latitude": 46.295898,
+   "longitude": 8.99213,
+   "elevation": 259
+  },
+  {
+   "code": "LSZT",
+   "name": "Lommis Airfield",
+   "town": "Lommis",
+   "kind": 0,
+   "latitude": 47.524399,
+   "longitude": 9.00306,
+   "elevation": 469
+  },
+  {
+   "code": "LSZO",
+   "name": "Luzern-Beromünster Airfield",
+   "town": "Neudorf",
+   "kind": 0,
+   "latitude": 47.188993,
+   "longitude": 8.204556,
+   "elevation": 654
+  },
+  {
+   "code": "LSMM",
+   "name": "Meiringen Air Base",
+   "town": "Meiringen",
+   "kind": 0,
+   "latitude": 46.742324,
+   "longitude": 8.108919,
+   "elevation": 578
+  },
+  {
+   "code": "LSZM",
+   "name": "Mollis Airfield",
+   "town": "Mollis",
+   "kind": 0,
+   "latitude": 47.078353,
+   "longitude": 9.064662,
+   "elevation": 453
+  },
+  {
+   "code": "LSTR",
+   "name": "Montricher Airfield",
+   "town": "Montricher",
+   "kind": 0,
+   "latitude": 46.590263,
+   "longitude": 6.400591,
+   "elevation": 664
+  },
+  {
+   "code": "LSTO",
+   "name": "Môtiers Airfield",
+   "town": "Môtiers",
+   "kind": 0,
+   "latitude": 46.916698,
+   "longitude": 6.615,
+   "elevation": 732
+  },
+  {
+   "code": "LSPU",
+   "name": "Münster Airfield",
+   "town": "Münster",
+   "kind": 0,
+   "latitude": 46.480301,
+   "longitude": 8.26333,
+   "elevation": 1335
+  },
+  {
+   "code": "LSGN",
+   "name": "Neuchâtel Airfield",
+   "town": "Boudry",
+   "kind": 0,
+   "latitude": 46.957371,
+   "longitude": 6.864574,
+   "elevation": 435
+  },
+  {
+   "code": "LSPO",
+   "name": "Olten Airfield",
+   "town": "Olten",
+   "kind": 0,
+   "latitude": 47.34131,
+   "longitude": 7.88494,
+   "elevation": 417
+  },
+  {
+   "code": "LSVP",
+   "name": "Petersgrat Mountain Landing Site",
+   "town": "Firnplateau",
+   "kind": 0,
+   "latitude": 46.468889,
+   "longitude": 7.828333,
+   "elevation": 0
+  },
+  {
+   "code": "LSTA",
+   "name": "Raron Airfield",
+   "town": "Raron",
+   "kind": 0,
+   "latitude": 46.30449,
+   "longitude": 7.819085,
+   "elevation": 618
+  },
+  {
+   "code": "LSGR",
+   "name": "Reichenbach Air Base",
+   "town": "Reichenbach im Kandertal",
+   "kind": 0,
+   "latitude": 46.613602,
+   "longitude": 7.67778,
+   "elevation": 727
+  },
+  {
+   "code": "LSYR",
+   "name": "Rosa Blanche Mountain Landing Site",
+   "town": "Grat südlich Gipfel",
+   "kind": 0,
+   "latitude": 46.060833,
+   "longitude": 7.354722,
+   "elevation": 0
+  },
+  {
+   "code": "LSGK",
+   "name": "Saanen Airfield",
+   "town": "Saanen",
+   "kind": 0,
+   "latitude": 46.486525,
+   "longitude": 7.248359,
+   "elevation": 1008
+  },
+  {
+   "code": "LSTS",
+   "name": "Sankt Stephan Airfield",
+   "town": "Sankt Stephan",
+   "kind": 0,
+   "latitude": 46.497398,
+   "longitude": 7.41257,
+   "elevation": 1007
+  },
+  {
+   "code": "LSPF",
+   "name": "Schmerlat Airfield",
+   "town": "Neunkirch",
+   "kind": 0,
+   "latitude": 47.690203,
+   "longitude": 8.526178,
+   "elevation": 463
+  },
+  {
+   "code": "LSZX",
+   "name": "Schänis Airfield",
+   "town": "Schänis",
+   "kind": 0,
+   "latitude": 47.1717,
+   "longitude": 9.03944,
+   "elevation": 416
+  },
+  {
+   "code": "LSZV",
+   "name": "Sitterdorf Airfield",
+   "town": "Sitterdorf",
+   "kind": 0,
+   "latitude": 47.5089,
+   "longitude": 9.26278,
+   "elevation": 506
+  },
+  {
+   "code": "LSZK",
+   "name": "Speck-Fehraltorf Airfield",
+   "town": "Fehraltorf",
+   "kind": 0,
+   "latitude": 47.3764,
+   "longitude": 8.7575,
+   "elevation": 533
+  },
+  {
+   "code": "LSZW",
+   "name": "Thun Airfield",
+   "town": "Thun",
+   "kind": 0,
+   "latitude": 46.756401,
+   "longitude": 7.60056,
+   "elevation": 560
+  },
+  {
+   "code": "LSPN",
+   "name": "Triengen Airfield",
+   "town": "Triengen",
+   "kind": 0,
+   "latitude": 47.2267,
+   "longitude": 8.07806,
+   "elevation": 486
+  },
+  {
+   "code": "LSVV",
+   "name": "Vorabgletscher Mountain Landing Site",
+   "town": "Sattel",
+   "kind": 0,
+   "latitude": 46.878333,
+   "longitude": 9.151944,
+   "elevation": 0
+  },
+  {
+   "code": "LSPV",
+   "name": "Wangen-Lachen Airfield",
+   "town": "Wangen",
+   "kind": 0,
+   "latitude": 47.204835,
+   "longitude": 8.867346,
+   "elevation": 407
+  },
+  {
+   "code": "LSPH",
+   "name": "Winterthur Airfield",
+   "town": "Winterthur",
+   "kind": 0,
+   "latitude": 47.514999,
+   "longitude": 8.77194,
+   "elevation": 459
+  },
+  {
+   "code": "LSGY",
+   "name": "Yverdon-les-Bains Airfield",
+   "town": "Yverdon-les-Bains",
+   "kind": 0,
+   "latitude": 46.761871,
+   "longitude": 6.613178,
+   "elevation": 433
+  },
+  {
+   "code": "LSTZ",
+   "name": "Zweisimmen Airfield",
+   "town": "Zweisimmen",
+   "kind": 0,
+   "latitude": 46.551713,
+   "longitude": 7.381012,
+   "elevation": 935
+  }
+ ]
+}
